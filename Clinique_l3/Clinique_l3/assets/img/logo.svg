@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 64" width="280" height="64" role="img" aria-label="Logo Clinique Espoir">
+  <!-- Icône -->
+  <rect x="2" y="4" width="56" height="56" rx="13" fill="#D9541E"/>
+  <rect x="6" y="8" width="48" height="48" rx="10" fill="none" stroke="#F3EEE3" stroke-opacity="0.3" stroke-width="1.5"/>
+  <path d="M26 17h8v11h11v8H34v11h-8V36H15v-8h11V17z" fill="#FFFFFF"/>
+  <!-- Typographie éditoriale -->
+  <text x="72" y="31" font-family="Georgia, 'Times New Roman', serif" font-size="21" font-weight="700" fill="#111111" letter-spacing="-0.3">Clinique Espoir</text>
+  <text x="72" y="51" font-family="'Segoe UI', Arial, sans-serif" font-size="12" font-weight="600" fill="#D9541E" letter-spacing="1.4">GESTION MÉDICALE • L3</text>
+</svg>
